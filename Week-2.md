@@ -1,13 +1,18 @@
 # Dinsdag
-# Naam
+# Sander Grimmelikhuizen
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Interview met de klant, eerste keer was het niet voldoende daarna zijn we op her-gesprek gegaan en toen was alles in orde.
 
 **Wat ga je vandaag doen? **
 
+Ik ga vandaag de behoefteanalyse maken, en later zal ik met de groep de groepsversie maken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht geen obstakels met het invullen van de behoefteanalyse.
 
-# Faabian van Lierop
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 Sinds vorige keer interview gehouden, ging niet helemaal goed dus toen de vragen veranderd dus opnieuw gehouden
