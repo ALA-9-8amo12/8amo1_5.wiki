@@ -35,13 +35,18 @@ verwacht geen problemen
 
 
 # Donderdag
-# Naam
+# Sander
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik heb de vorige keer de behoefteanalyse afgemaakt. Ik had hierbij hulp gevraagd bij Fabian voor extra informatie.
 
 **Wat ga je vandaag doen? **
 
+Ik ga vandaag de plan van aanpak maken, daarna als het groepje er klaar voor is de groepsversie van de plan van aanpak.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht geen problemen met het maken van de plan van aanpak. Maar anders kan ik het later nog vragen.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
