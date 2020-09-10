@@ -48,12 +48,12 @@ Ik ga vandaag de plan van aanpak maken, daarna als het groepje er klaar voor is 
 
 Ik verwacht geen problemen met het maken van de plan van aanpak. Maar anders kan ik het later nog vragen.
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan? intreveiws gedaan en de behoefteanalyse afgemaakt
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? plan van aanpak afmaken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen? organiseren en de documenten naam geven
 
 
 # Naam
