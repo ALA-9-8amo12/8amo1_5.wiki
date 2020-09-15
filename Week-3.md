@@ -27,8 +27,10 @@ vandaag nog snel de groepsversie van onze behoefteanalyse maken aangezien die no
 ik verwacht geen problemen
 
 # Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+plan van aanpak individual afgemaakt
 
 **Wat ga je vandaag doen? **
+groep versie afmakem
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ik verwacht geen problemen
