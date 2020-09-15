@@ -13,12 +13,18 @@ De groepsversie van de behoefteanalyse samen uploaden.
 
 Ik verwacht geen problemen.
 
-# Naam
+# Fabian
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Het plan van aanpak gemaakt en daarna de groepsversie in elkaar gezet.
 
 **Wat ga je vandaag doen? **
 
+vandaag nog snel de groepsversie van onze behoefteanalyse maken aangezien die nog niet af was
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik verwacht geen problemen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
