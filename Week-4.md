@@ -1,11 +1,11 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan? fo afgemaakt
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? fo groepversie afmaken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen? nixq
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
