@@ -41,12 +41,18 @@ verwacht geen problemen
 
 # Donderdag
 
-# Naam
+# Sander Grimmelikhuizen
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Functioneel ontwerp afgemaakt
 
 **Wat ga je vandaag doen? **
 
+Beginnen aan technische ontwerp
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Niet echt iets.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
