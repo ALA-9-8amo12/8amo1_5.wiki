@@ -61,7 +61,7 @@ Gewerkt aan functioneel ontwerp
 
 **Wat ga je vandaag doen? **
 
-functioneel ontwerp opnieuw afronden aangezien ik mijn designs kwijt ben
+functioneel ontwerp opnieuw afronden aangezien ik mijn designs kwijt ben en dan beginnen aan het technisch ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
