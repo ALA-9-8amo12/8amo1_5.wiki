@@ -54,12 +54,18 @@ Beginnen aan technische ontwerp
 
 Niet echt iets.
 
-# Naam
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Gewerkt aan functioneel ontwerp
 
 **Wat ga je vandaag doen? **
 
+functioneel ontwerp opnieuw afronden aangezien ik mijn designs kwijt ben
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+verwacht geen obstakels
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
