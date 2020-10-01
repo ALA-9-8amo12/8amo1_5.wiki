@@ -22,7 +22,7 @@ Begonnen aan het TO en daarvan dat ERD gemaakt
 
 Klassediagram maken en dan TO bespreken met de groep
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?*
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 Denk het niet
 
