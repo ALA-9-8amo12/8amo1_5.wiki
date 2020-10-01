@@ -28,9 +28,14 @@ Denk het niet
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
+ik heb de klassen diagram af
 
 **Wat ga je vandaag doen? **
 
+erd afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ja want geen idee hoe ik dat ga maken dus mijn team kan mij hiermee helpen
 
 
