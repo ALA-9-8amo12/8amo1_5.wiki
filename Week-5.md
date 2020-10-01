@@ -13,12 +13,18 @@ Groepsversie maken van TO.
 
 Niks, alleen ik verwacht teamwork.
 
-# Naam
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Begonnen aan het TO en daarvan dat ERD gemaakt
 
 **Wat ga je vandaag doen? **
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Klassediagram maken en dan TO bespreken met de groep
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?*
+
+Denk het niet
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
