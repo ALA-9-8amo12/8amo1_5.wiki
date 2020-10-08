@@ -29,12 +29,18 @@ geen idee, denk niet dat er problemen zijn
 
 # Donderdag
 
-# Naam
+# Sander Grimmelikhuizen
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik was er de vorige keer niet. Dus het laatste stand up was de to groepsversie
 
 **Wat ga je vandaag doen? **
 
+Ontwikkel omgeving maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
