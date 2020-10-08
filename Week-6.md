@@ -42,12 +42,18 @@ Ontwikkel omgeving maken
 
 Nee
 
-# Naam
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ontwikkelomgeving afgemaakt
 
 **Wat ga je vandaag doen? **
 
+Groepsversie bespreken en dan die maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+denk geen problemen te verwachten
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
