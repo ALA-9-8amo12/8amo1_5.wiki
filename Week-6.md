@@ -55,11 +55,10 @@ Groepsversie bespreken en dan die maken
 
 denk geen problemen te verwachten
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
+# sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan? nix
+**Wat ga je vandaag doen? ontwikkelomgeving afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+miss met de inhoud
 
