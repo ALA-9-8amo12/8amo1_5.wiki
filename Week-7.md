@@ -13,12 +13,18 @@ Verder met het onderzoeken wat nog niet in orde is.
 
 Geen hulp nodig van het team
 
-# Naam
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Bestanden gecheckt en takenlijst ingevuld
 
 **Wat ga je vandaag doen? **
 
+Ander vak werken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
