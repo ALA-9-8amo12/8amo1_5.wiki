@@ -48,12 +48,18 @@ Naast de daily stand up zijn wij klaar.
 
 Geen problemen op het oog.
 
-# Naam
+# Fabian van Lierop
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Vorige keer aan android gewerkt
 
 **Wat ga je vandaag doen? **
 
+Vandaag aan UML werken en daarna wat android doen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen problemen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
