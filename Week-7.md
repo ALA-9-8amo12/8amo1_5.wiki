@@ -26,12 +26,12 @@ Ander vak werken
 
 geen
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan? ontwikkel omgeving van de groep bekeken
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? verder met andere vaken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen? nee
 
 # Donderdag
 
@@ -61,11 +61,12 @@ Vandaag aan UML werken en daarna wat android doen
 
 geen problemen
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# sepehr
+**Wat heb je sinds de vorige stand-up gedaan? paar andere school opdrachten af gekregen
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? verder met andere school opdrachten
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+geen
 
 
