@@ -35,12 +35,18 @@ geen
 
 # Donderdag
 
-# Naam
+# Sander Grimmelikhuizen
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Alles na gecheckt wat dhr.bouk ons opgaf.
 
 **Wat ga je vandaag doen? **
 
+Naast de daily stand up zijn wij klaar.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen problemen op het oog.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
