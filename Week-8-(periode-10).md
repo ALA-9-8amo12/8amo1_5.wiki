@@ -12,12 +12,18 @@ Verder met de splashscreen af te maken.
 
 Ja, ik verwacht veel problemen want ik zie de moeilijkheid, dus als ik het niet red vraag ik later hulp aan mijn groepje.
 
-## Naam
+## Fabian 
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+anddroid project aangemaakt en in github gezet
 
 **Wat ga je vandaag doen?**
 
+beginnen aan het maken van een menu scherm
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nog niks, ik kijk wel waar ik tegenaan loop
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
