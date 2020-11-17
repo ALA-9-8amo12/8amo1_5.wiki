@@ -29,6 +29,7 @@ nog niks, ik kijk wel waar ik tegenaan loop
 **Wat heb je sinds de vorige stand-up gedaan?
 
 
+
 **Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
@@ -37,9 +38,11 @@ nog niks, ik kijk wel waar ik tegenaan loop
 # Donderdag
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?
-
+ik heb de splash screen af
 
 **Wat ga je vandaag doen?**
+
+
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
@@ -56,5 +59,7 @@ de vraag is wat voor soort menu moet ik maken?
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
+een begin gemaakt aan de menu scherm
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+ik weet niet wat voor soort menu ik moet maken
