@@ -25,35 +25,25 @@ beginnen aan het maken van een menu scherm
 
 nog niks, ik kijk wel waar ik tegenaan loop
 
+
+
 ## Sepehr abdoli
 **Wat heb je sinds de vorige stand-up gedaan?
+splash screen afgemaakt
+**Wat ga je vandaag doen?
+begin maken aan de menu
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+ik weet niet wat voor soort menu ik moet maken
 
-
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
 # Donderdag
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?
-ik heb de splash screen af
-
-**Wat ga je vandaag doen?**
 
 
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-ik heb de splaschreen af
-**Wat ga je vandaag doen?
-een begin maken aan de mu
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?
-de vraag is wat voor soort menu moet ik maken?
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
