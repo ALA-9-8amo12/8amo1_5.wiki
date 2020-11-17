@@ -25,8 +25,9 @@ beginnen aan het maken van een menu scherm
 
 nog niks, ik kijk wel waar ik tegenaan loop
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan?
+
 
 **Wat ga je vandaag doen?**
 
@@ -35,7 +36,8 @@ nog niks, ik kijk wel waar ik tegenaan loop
 
 # Donderdag
 ## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?
+
 
 **Wat ga je vandaag doen?**
 
@@ -43,10 +45,12 @@ nog niks, ik kijk wel waar ik tegenaan loop
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+ik heb de splaschreen af
+**Wat ga je vandaag doen?
+een begin maken aan de mu
 
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+de vraag is wat voor soort menu moet ik maken?
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
