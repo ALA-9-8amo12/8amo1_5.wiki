@@ -29,23 +29,35 @@ nog niks, ik kijk wel waar ik tegenaan loop
 
 ## Sepehr abdoli
 **Wat heb je sinds de vorige stand-up gedaan?
+
 splash screen afgemaakt
+
 **Wat ga je vandaag doen?
+
 begin maken aan de menu
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?
+
 ik weet niet wat voor soort menu ik moet maken
 
 
 
 # Donderdag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?
 
+begonnen aan het menu scherm
+
+**Wat ga je vandaag doen?**
+
+het menu scherm afmaken
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+
+verwacht geen problemen
 
 
-
-
-## Naam
+## Sepehr
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
