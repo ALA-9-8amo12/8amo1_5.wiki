@@ -58,10 +58,11 @@ verwacht geen problemen
 
 
 ## Sepehr
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?
+onderzoek gedaan welke menu ik moet maken
 
 **Wat ga je vandaag doen?**
-een begin gemaakt aan de menu scherm
+menu scherm afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?
-ik weet niet wat voor soort menu ik moet maken
+veel vetraging op android studio
