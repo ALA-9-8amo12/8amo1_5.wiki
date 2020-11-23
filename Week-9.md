@@ -25,12 +25,15 @@ bespreken met groepje en daarna kijken of ik kan helpen met splash screen
 
 geen idee, denk niet dat ik problemen heb
 
-## Naam
+## Sepehr abdoli
 **Wat heb je sinds de vorige stand-up gedaan?**
+splashscreen af en de menu
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?
+presenteren
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+alles verplaatsen
 
 
 # Dinsdag
