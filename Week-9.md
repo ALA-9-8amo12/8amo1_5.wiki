@@ -12,12 +12,18 @@ verder met het afmaken van de splashscreen
 
 Ik hoop graag dat mijn teamleden mij kunnen helpen
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+menu scherm afgemaakt
 
 **Wat ga je vandaag doen?**
 
+bespreken met groepje en daarna kijken of ik kan helpen met splash screen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen idee, denk niet dat ik problemen heb
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
