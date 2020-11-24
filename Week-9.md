@@ -37,12 +37,18 @@ alles verplaatsen
 
 
 # Dinsdag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Geholpen met splash screen en nog categorie scherm gemaakt
 
 **Wat ga je vandaag doen?**
 
+Kijken naar Firebase
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Geen idee, denk dat het wel goed komt
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
