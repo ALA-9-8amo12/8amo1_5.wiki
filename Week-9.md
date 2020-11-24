@@ -50,12 +50,18 @@ Kijken naar Firebase
 
 Geen idee, denk dat het wel goed komt
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+De splashscreen afgemaakt.
 
 **Wat ga je vandaag doen?**
 
+Presenteren en verder met de firebase opdracht
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht enkele probleempjes mocht ik er echt niet uitkomen dan helpt mijn team me wel.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
