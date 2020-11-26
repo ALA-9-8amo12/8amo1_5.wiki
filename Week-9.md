@@ -72,12 +72,18 @@ Ik verwacht enkele probleempjes mocht ik er echt niet uitkomen dan helpt mijn te
 
 
 # Donderdag
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met firebase
 
 **Wat ga je vandaag doen?**
 
+Firebase afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik verwacht tot nu geen problemen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
