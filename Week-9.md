@@ -85,12 +85,18 @@ Firebase afmaken
 
 Ik verwacht tot nu geen problemen.
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## sepehr
+**Wat heb je sinds de vorige stand-up gedaan?
+een begin aangemaakt aan firebase
 
-**Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Wat ga je vandaag doen?
+
+met sander firebase proberen maken
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+
+firebase
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
