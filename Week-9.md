@@ -98,11 +98,16 @@ met sander firebase proberen maken
 
 firebase
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+vorige keer had ik wat problemen dus heb ik niet echt iets kunnen doen
 
 **Wat ga je vandaag doen?**
 
+vandaag ga ik alvast een begin maken aan de oefenpagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+verwacht niet echt problemen, maar ga uiteindelijk wel de firebase nodig hebben
 
