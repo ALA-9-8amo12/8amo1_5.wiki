@@ -1,10 +1,16 @@
 # Maandag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+wou een begin maken aan de oefenpagina maar firebase was nog niet af
 
 **Wat ga je vandaag doen?**
 
+kijken of ik zelf snel een firebase kan fixen, en dan hopelijk nog oefenpagina maken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nog niks
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
