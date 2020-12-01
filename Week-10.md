@@ -34,12 +34,18 @@ Had examen
 
 
 # Dinsdag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+sander geholpen om de firebase af te maken
 
 **Wat ga je vandaag doen?**
 
+begin maken aan de oefenpagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+misschien dat glide een issue gaat zijn maar ik denk dat het wel goed komt
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
