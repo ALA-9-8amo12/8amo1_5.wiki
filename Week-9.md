@@ -63,12 +63,15 @@ Presenteren en verder met de firebase opdracht
 
 Ik verwacht enkele probleempjes mocht ik er echt niet uitkomen dan helpt mijn team me wel.
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Sepehr
+**Wat heb je sinds de vorige stand-up gedaan?
+bezig geweest met examens
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?
+taken indelen
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+nee
 
 
 # Donderdag
