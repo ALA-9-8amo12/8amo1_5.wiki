@@ -47,12 +47,18 @@ begin maken aan de oefenpagina
 
 misschien dat glide een issue gaat zijn maar ik denk dat het wel goed komt
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met de firebase vooral met de json bestand
 
 **Wat ga je vandaag doen?**
 
+Helpen met het maken van de oefenpagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
