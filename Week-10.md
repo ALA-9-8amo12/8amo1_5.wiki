@@ -12,12 +12,18 @@ kijken of ik zelf snel een firebase kan fixen, en dan hopelijk nog oefenpagina m
 
 nog niks
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Had examen
 
 **Wat ga je vandaag doen?**
 
+Had examen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Had examen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
