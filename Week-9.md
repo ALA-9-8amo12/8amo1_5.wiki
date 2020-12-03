@@ -90,14 +90,14 @@ Ik verwacht tot nu geen problemen.
 
 ## sepehr
 **Wat heb je sinds de vorige stand-up gedaan?
-een begin aangemaakt aan firebase
-
+categorie pagina werkend gekregen lokal
 
 **Wat ga je vandaag doen?
+dit via de firebase doen
 
-met sander firebase proberen maken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?
+geen idee hoe dit moet
 
 firebase
 
