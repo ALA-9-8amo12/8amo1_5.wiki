@@ -69,12 +69,18 @@ Nee
 
 
 # Donderdag
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Bezig geweest met het invoeren van een plaatje uit de json firebase
 
 **Wat ga je vandaag doen?**
 
+verder met de plaatje invoeren
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik heb problemen met het invoeren van de plaatje, heb geen idee hoe het moet. Ik hoop dat mijn team me kan helpen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
