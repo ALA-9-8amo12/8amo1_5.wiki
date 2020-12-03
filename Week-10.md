@@ -82,12 +82,18 @@ verder met de plaatje invoeren
 
 Ik heb problemen met het invoeren van de plaatje, heb geen idee hoe het moet. Ik hoop dat mijn team me kan helpen.
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+de slide werkend op de oefenpagina met een static image
 
 **Wat ga je vandaag doen?**
 
+kijken of ik de data van firebase in de pagina krijg
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+ik heb geen idee hoe ik dit ga doen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
