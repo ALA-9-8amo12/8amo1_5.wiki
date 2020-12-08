@@ -12,12 +12,18 @@ Verder met het verwerken van de plaatjes
 
 Het team zou mij best kunnen helpen met de plaatjes en de firebase
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+had examen
 
 **Wat ga je vandaag doen?**
 
+examen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+examen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -41,12 +47,18 @@ verder het afmaken ervan
 
 1 Persoon moet de JSON uploaden.
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+vorige keer had ik examen, heb wel het laden van plaatjes werkend gekregen
 
 **Wat ga je vandaag doen?**
 
+vandaag ga ik de oefenpagina afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+verwacht geen problemen meer
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
