@@ -28,12 +28,18 @@ Het team zou mij best kunnen helpen met de plaatjes en de firebase
 
 
 # Dinsdag
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Progressie gemaakt met de categorie
 
 **Wat ga je vandaag doen?**
 
+verder het afmaken ervan
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+1 Persoon moet de JSON uploaden.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
