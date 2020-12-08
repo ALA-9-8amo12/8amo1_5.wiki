@@ -25,17 +25,22 @@ examen
 
 examen
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Sepehr Abdoli
+**Wat heb je sinds de vorige stand-up gedaan?
+opgezocht hoe ik de database met mijn app verbind
 
-**Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Wat ga je vandaag doen?
+doorzoeken
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+geen goede source vinden
 
 
 # Dinsdag
 ## Sander
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?
+
 
 Progressie gemaakt met de categorie
 
@@ -60,17 +65,22 @@ vandaag ga ik de oefenpagina afmaken
 
 verwacht geen problemen meer
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Sepehr Abdoli
+**Wat heb je sinds de vorige stand-up gedaan?
+bezig geweest met een goeie source vinden
 
-**Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Wat ga je vandaag doen?
+wachten tot sander klaar is en zijn code bestuderen
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+geduld
 
 
 # Donderdag
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 
 **Wat ga je vandaag doen?**
 
