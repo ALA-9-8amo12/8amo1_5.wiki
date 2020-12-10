@@ -91,12 +91,18 @@ het laten horen van de audio
 
 denk dat het wel goed komt
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Categorieën afgemaakt.
 
 **Wat ga je vandaag doen?**
 
+Helpen met de groepje
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nope
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
