@@ -78,13 +78,18 @@ geduld
 
 
 # Donderdag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+had gisteren en dinsdag wat issues thuis met internet en stroom, maar ik heb het laten zien van een woord en de plaatjes af samen met de swipe
 
 **Wat ga je vandaag doen?**
 
+het laten horen van de audio
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+denk dat het wel goed komt
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
