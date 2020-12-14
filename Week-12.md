@@ -33,10 +33,12 @@ nog even verder ermee
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
+Splash screen, oefenpagina en als het goed is categorie zijn af, spelen moet nog
 
 **Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
+met sander mee gekeken hoe hij de categorie afmaakte
+**Wat ga je vandaag doen?
+met fabian door kijken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
