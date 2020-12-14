@@ -1,12 +1,20 @@
 # Maandag
-## Naam
+## Fabian
 **Wat is af? En wat moet nog gedaan worden deze week?**
+
+Splash screen, oefenpagina en als het goed is categorie zijn af, spelen moet nog
 
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Oefenpagina afgemaakt
+
 **Wat ga je vandaag doen?**
 
+kijken of ik een begin kan maken aan spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen idee
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
