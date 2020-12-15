@@ -31,7 +31,7 @@ nog even verder ermee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## sepehr abdoli
 **Wat is af? En wat moet nog gedaan worden deze week?**
 Splash screen, oefenpagina en als het goed is categorie zijn af, spelen moet nog
 
@@ -78,11 +78,15 @@ Verder ermee
 
 Ja, ik heb geen error en geen plaatje
 
-## Naam
+## sepehr
 **Wat is af? En wat moet nog gedaan worden deze week?**
+Splash screen, en oefen is af, categorie en spel nog niet
 
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?
+ik had zelf nog geprobeerd om met mijn eigen branch sepehr-categorie door te gaan maar dit was niet gelukt
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?
+ik ga kijken of ik wat van code van sander kan leren
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+ik ga kijken hoe team dit gaat oplossen
