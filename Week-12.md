@@ -43,15 +43,23 @@ met fabian door kijken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Dinsdag
+# Fabian
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
+Splash screen, en oefen is af, categorie en spel nog niet
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+had gister rare errors met android studio dus heb nog niks aan spel gedaan
 
 **Wat ga je vandaag doen?**
 
+vandaag ga ik een begin maken aan spel
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen idee wat voor problemen ik moet verwachten
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
