@@ -43,8 +43,8 @@ met fabian door kijken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
-# Fabian
-## Naam
+# Dinsdag
+## Fabian
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
 Splash screen, en oefen is af, categorie en spel nog niet
