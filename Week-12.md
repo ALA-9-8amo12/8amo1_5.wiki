@@ -61,14 +61,22 @@ vandaag ga ik een begin maken aan spel
 
 geen idee wat voor problemen ik moet verwachten
 
-## Naam
+## Sander
 **Wat is af? En wat moet nog gedaan worden deze week?**
+
+Catogorie is bijna af
 
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Gewerkt eraan.
+
 **Wat ga je vandaag doen?**
 
+Verder ermee
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ja, ik heb geen error en geen plaatje
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
