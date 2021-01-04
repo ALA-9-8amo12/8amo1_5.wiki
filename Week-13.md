@@ -14,12 +14,17 @@ even kijken waar ik ookalweer was en dan verder met spelen
 nog niks eigenlijk
 
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+sepehr abdoli
+**Wat heb je sinds de vorige stand-up gedaan?
+voorbreiden voor examens
 
-**Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Wat ga je vandaag doen?
+verder gaan met project
+
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?
+nix
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
