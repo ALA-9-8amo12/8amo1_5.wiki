@@ -41,12 +41,18 @@ Nee
 
 
 # Dinsdag
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Opgestart.
 
 **Wat ga je vandaag doen?**
 
+Begin maken aan spelen.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik zie nog geen aankomende problemen.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
