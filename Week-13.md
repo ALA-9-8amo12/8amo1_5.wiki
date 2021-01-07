@@ -70,12 +70,18 @@ Ik zie nog geen aankomende problemen.
 
 
 # Donderdag
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Was bezig met stage.
 
 **Wat ga je vandaag doen?**
 
+Ook even aan stage werken daarna aan project.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Niet.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
