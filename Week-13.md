@@ -83,12 +83,19 @@ Ook even aan stage werken daarna aan project.
 
 Niet.
 
-## Naam
+## Fabian
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Beetje chaos geweest deze week dus heb niet veel kunnen doen
 
 **Wat ga je vandaag doen?**
 
+kijken of ik een woord met 6 plaatjes kan tonen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nog niks eigenlijk
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
