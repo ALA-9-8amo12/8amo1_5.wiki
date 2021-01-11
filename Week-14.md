@@ -12,12 +12,18 @@ Vandaag ga ik verder met spelen
 
 denk het niet
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Stage.
 
 **Wat ga je vandaag doen?**
 
+Verder met project en emails sturen naar stagebedrijven
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nope
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
