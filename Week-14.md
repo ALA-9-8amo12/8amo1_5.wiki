@@ -1,10 +1,16 @@
 # Maandag
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Eigenlijk niet zo veel, heb meer met stage bezig gehouden en dus niet zo veel aan project gewerkt
 
 **Wat ga je vandaag doen?**
 
+Vandaag ga ik verder met spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+denk het niet
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
