@@ -25,13 +25,13 @@ Verder met project en emails sturen naar stagebedrijven
 
 Nope
 
-## Naam
+## sepehr
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+stage stage stage
 **Wat ga je vandaag doen?**
-
+kiijken of ik nog een poging aan spel kan geven
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nopee
 # Dinsdag
 ## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -59,13 +59,13 @@ Veder met spelen
 
 Ik hoop dat mijn groepje ook verder komt.
 
-## Naam
+## sepehr
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+stage stage
 **Wat ga je vandaag doen?**
-
+opnieuw opzoek naar stage
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nope 
 
 # Donderdag
 ## Naam
