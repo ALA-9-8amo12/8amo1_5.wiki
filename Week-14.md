@@ -46,12 +46,18 @@ verder met spelen
 
 niks
 
-## Naam
+## Sander
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Begin gemaakt aan spelen, alleen op de verkeerde manier.
 
 **Wat ga je vandaag doen?**
 
+Veder met spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ik hoop dat mijn groepje ook verder komt.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
