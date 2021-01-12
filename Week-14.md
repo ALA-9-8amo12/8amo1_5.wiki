@@ -25,13 +25,18 @@ Verder met project en emails sturen naar stagebedrijven
 
 Nope
 
-## Naam
+## Fabian
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+begin gemaakt aan spelen
 
 **Wat ga je vandaag doen?**
 
+verder met spelen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+niks
 
 # Dinsdag
 ## Naam
